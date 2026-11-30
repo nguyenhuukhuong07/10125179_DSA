@@ -8,31 +8,33 @@
 - Lý do: Dễ hiểu, dễ cài đặt bằng cách dùng 2 vòng lặp for lồng nhau
 - Ý tưởng: Tìm giá trị lớn nhất, đẩy về cuối, mảng giảm đi 1 phần tử
 3. Xác định mã giả
-  BubbleSort(a, n)\\
-    lặp với i từ 0 đến n - 2\\
-      đổi <- sai\\
-      lặp với j từ 0 đến n - 2 - i\\
-        nếu a[j] > a[j + 1] thì\\
-          đổi a[j] <-> a[j + 1]\\
-          đổi <- đúng\\
-      nếu không đổi thì đúng\\
+```csharp
+  BubbleSort(a, n)
+    lặp với i từ 0 đến n - 2
+      đổi <- sai
+      lặp với j từ 0 đến n - 2 - i
+        nếu a[j] > a[j + 1] thì
+          đổi a[j] <-> a[j + 1]
+          đổi <- đúng
+      nếu không đổi thì đúng
+```
 4. Viết demo cho array ít nhất 5 phần tử
-  Mảng 5 phần tử nums = [4, 2, 7, 1, 3]\\
+  Mảng 5 phần tử nums = [4, 2, 7, 1, 3]\
 - Lượt 1 (i = 0):
-  4 > 2 -> Đổi: [2, 4, 7, 1, 3]\\
-  4 < 7 -> Giữ nguyên\\
-  7 > 1 -> Đổi: [2, 4, 1, 7, 3]\\
-  7 > 3 -> Đổi: [2, 4, 1, 3, 7] -> Chốt 7 ở cuối\\
+  4 > 2 -> Đổi: [2, 4, 7, 1, 3]\
+  4 < 7 -> Giữ nguyên\
+  7 > 1 -> Đổi: [2, 4, 1, 7, 3]\
+  7 > 3 -> Đổi: [2, 4, 1, 3, 7] -> Chốt 7 ở cuối\
 - Lượt 2 (i = 1):
-  2 < 4 -> Giữ nguyên\\
-  4 > 1 -> Đổi: [2, 1, 4, 3, 7]\\
-  4 > 3 -> Đổi: [2, 1, 3, 4, 7] -> Chốt 4, 7 ở cuối\\
+  2 < 4 -> Giữ nguyên\
+  4 > 1 -> Đổi: [2, 1, 4, 3, 7]\
+  4 > 3 -> Đổi: [2, 1, 3, 4, 7] -> Chốt 4, 7 ở cuối\
 - Lượt 3 (i = 2):
-  2 > 1 -> Đổi: [1, 2, 3, 4, 7]\\
-  2 < 3 -> Giữ nguyên: [1, 2, 3, 4, 7] -> Chốt 3, 4, 7 ở cuối\\
+  2 > 1 -> Đổi: [1, 2, 3, 4, 7]\
+  2 < 3 -> Giữ nguyên: [1, 2, 3, 4, 7] -> Chốt 3, 4, 7 ở cuối\
 - Lượt 4 (i = 3):
-  1 < 2 -> Giữ nguyên -> Dừng\\
-Kết quả cuối cùng: [1, 2, 3, 4, 7]\\
+  1 < 2 -> Giữ nguyên -> Dừng\
+Kết quả cuối cùng: [1, 2, 3, 4, 7]\
 5. Viết mã chạy được
 ```csharp
   class BubbleSort {
