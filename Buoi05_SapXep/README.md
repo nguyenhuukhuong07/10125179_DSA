@@ -19,7 +19,7 @@
       nếu không đổi thì đúng
 ```
 4. Viết demo cho array ít nhất 5 phần tử
-  Mảng 5 phần tử nums = [4, 2, 7, 1, 3]\
+  Mảng 5 phần tử nums = [4, 2, 7, 1, 3]
 - Lượt 1 (i = 0):
   4 > 2 -> Đổi: [2, 4, 7, 1, 3]\
   4 < 7 -> Giữ nguyên\
