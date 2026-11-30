@@ -34,7 +34,7 @@
   2 < 3 -> Giữ nguyên: [1, 2, 3, 4, 7] -> Chốt 3, 4, 7 ở cuối
 - Lượt 4 (i = 3):
   1 < 2 -> Giữ nguyên -> Dừng\
-Kết quả cuối cùng: [1, 2, 3, 4, 7]\
+Kết quả cuối cùng: [1, 2, 3, 4, 7]
 5. Viết mã chạy được
 ```csharp
   class BubbleSort {
