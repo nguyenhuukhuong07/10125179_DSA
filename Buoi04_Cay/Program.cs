@@ -21,7 +21,7 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-        Console.WriteLine("BUỔI 06: CÂY");
+        Console.WriteLine("BUỔI 04: CÂY");
 
         Console.WriteLine("\nBÀI 1: Đếm số nút trên cây nhị phân");
         Bai1();
